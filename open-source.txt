@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Glaum Technologies - One Stop solution for your business needs | True Up Accounting </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="NOODP">
+	<meta name="google" content="notranslate" />
+	<meta name="description" content="One stop solution for all your business needs productivity, accounting, etc. TrueUp Erp Software, TechLite Service Solution ...">
+    <?php include './includes/css.php'; ?>
+</head>
+<body>
+<?php
+include('includes/header.php');
+//include('includes/banner.php');
+?>
+
+<!--3. Inventory-->
+<!--4. Daybook-->
+<!--5. Reports-->
+
+<section id="" class="container-fluid nopad-sides relative true_up_banner">
+    <!--    <div class="banner_overlay always"></div>-->
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+            <div class="col-lg-12 true_up_center">
+                <img src="images/trueup_erp_software.png" style="width: 250px;">
+                <p class="small_space_top text-justify">
+                    TrueUP is a online accounting/inventory/billing software. 
+  It is scalable and customizable for different industry needs. 
+  A perfect choice for your business inventory and accounting needs 
+    because it is enabling online account management and one-stop solution for all your business management needs.
+                </p>
+                <a class="readmore orange" href="buy.php">Buy</a>
+                <a class="readmore outlineblue" href="demo.php">Demo</a>
+            </div>
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+<section id="" class="container-fluid nopad-sides relative po">
+    <div class="image_overlay always right_half po_image hidden-sm hidden-xs"></div>
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+            <div class="col-lg-6 nopad-left">
+                <h1 class="title nopad"><span class="line white">Purchase</span></h1>
+                <p class="space_top text-justify">
+                    Since you are find that hard to manage Purchase/Invoice/Return.
+	We are here to provide the one-stop solution for that. Crystal clear reports for your business
+	and more customizable forms. 
+					<br>
+                    <br>
+                    Fully automated functionality for easy generation of Quotation with latest web technology jquery and Boot Strap. 
+                </p>
+            </div>
+            <div class="col-lg-6 nopad-right text-center hidden-md hidden-lg">
+                <img src="images/po_png.png" style="width: 100%;"/>
+            </div>
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+
+<section id="" class="container-fluid nopad-sides relative grey_section">
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+
+            <div class="col-lg-6 nopad-right text-center">
+                <img src="images/techlite.png" style="width: 100%;"/>
+            </div>
+            <div class="col-lg-6 nopad-left">
+                <h1 class="title nopad"><span class="line">Sales</span></h1>
+                <p class="space_top text-justify">
+                    Monitor your business sales and revenue growth in real-time view it helps you to find the revenue leakage.
+	You can customize your sales reports as you want, it guides you to find out the specific leakage in detail.
+                </p>
+            </div>
+
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+
+<section id="" class="container-fluid nopad-sides relative inventory white">
+    <div class="image_overlay always right_half inventory_image hidden-sm hidden-xs"></div>
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+            <div class="col-lg-6 nopad-left">
+                <h1 class="title nopad"><span class="line white">Quotation</span></h1>
+                <p class="space_top text-justify">
+                    Complete consolidated view of products description to generate Quotation.
+	Provision to convert every Quotation to Delivery Challan or Invoice.
+                    <br>
+                    <br>
+                    Fully automated functionality for easy generation of Quotation with latest web technology jquery and Boot Strap. 
+                </p>
+            </div>
+            <div class="col-lg-6 nopad-right text-center hidden-md hidden-lg">
+                <img src="images/inventory.png" style="width: 100%;"/>
+            </div>
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+
+<section id="" class="container-fluid nopad-sides relative grey_section">
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+
+            <div class="col-lg-6 nopad-right text-center">
+                <img src="images/book.png" style="width: 200px; height: auto;"/>
+            </div>
+            <div class="col-lg-6 nopad-left">
+                <h1 class="title nopad"><span class="line">Daybook</span></h1>
+                <p class="space_top text-justify">
+                    Daybook is the provision for recording a firms Incomes and Expenses, user friendly entry form for Income, 
+                    Expense and Banking process. The System will automatically generate all required reports Journal, Ledger, Accounts Statements from 
+                    Daybook Entry.
+                </p>
+            </div>
+
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+
+<section id="" class="container-fluid nopad-sides relative white_bg">
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+
+
+            <div class="col-lg-6 nopad-left">
+                <h1 class="title nopad"><span class="line">Reports</span></h1>
+                <p class="space_top text-justify">
+                    Get more in-sightful reports about your business growth, sales, purchase, revenue and loss .
+	You can easily search for a specific instance and export it to a preffered format.
+                </p>
+            </div>
+            <div class="col-lg-6 nopad-right text-center">
+                <img src="images/reports.png" style="width: 250px; height: auto;"/>
+            </div>
+
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+<section id="plans" class="container-fluid nopad-sides relative grey_section">
+    <div class="col-lg-12 space_top space_bottom">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10">
+
+            <h1 class="title nopad text-center">Plans</h1>
+            <div class="col-lg-12 nopad-left plans_holder space_bottom">
+
+                <table width="100%" class="plans" border="1">
+                    <thead>
+                    <tr>
+                        <th></th>
+                        <th style="">Basic<br>
+                            <select class="black">
+                                <option>Rs. 500/month</option>
+								<option>Rs. 2800/half yearly</option>
+								<option>Rs. 5500/yearly</option>
+                            </select>
+                        </th>
+                        <th>Premium
+                            <br><select class="black">
+                                <option>Rs. 750/month</option>
+								<option>Rs. 4300/half yearly</option>
+								<option>Rs. 8500/yearly</option>
+                            </select>
+                        </th>
+                        <th>Professional
+                            <br><select class="black">
+                                <option>Rs. 1000/month</option>
+								<option>Rs. 5800/half yearly</option>
+								<option>Rs. 11500/yearly</option>
+                            </select>
+                        </th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td class="bold">Purchase Order</td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                    </tr>
+                    <tr>
+                        <td class="bold">Sales</td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                    </tr>
+					<tr>
+                        <td class="bold">Inventory</td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                    </tr>
+                    <tr>
+                        <td class="bold">Reports</td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                        <td><img class="ticks" src="images/tick.png"></td>
+                    </tr>
+					<tr>
+                        <td class="bold">Users</td>
+                        <td>20</td>
+                        <td>50</td>
+                        <td>Above 50</td>
+                    </tr>
+                    
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="col-lg-1"></div>
+    </div>
+</section>
+
+<?php include './includes/footer.php'; ?>
+<?php include './includes/js.php'; ?>
+</body>
+</html>

@@ -1,0 +1,515 @@
+/*=========================================
+GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --primary:#0F62FE;
+    --secondary:#13B5EA;
+
+    --dark:#111827;
+    --white:#ffffff;
+    --text:#6B7280;
+    --border:#E5E7EB;
+
+    --shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+/*=========================================
+RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+}
+
+/*=========================================
+HEADER
+=========================================*/
+
+header{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.2);
+
+    transition:.35s;
+
+    box-shadow:var(--shadow);
+
+}
+
+header.active{
+
+    background:#fff;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+/*=========================================
+TOP BAR
+=========================================*/
+
+.pattern_bar{
+
+    height:42px;
+
+    background:linear-gradient(90deg,#0F62FE,#13B5EA);
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+    padding:0 7%;
+
+}
+
+.social_holder{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.social{
+
+    width:34px;
+    height:34px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+}
+
+.social:hover{
+
+    background:#fff;
+
+    color:var(--primary);
+
+    transform:translateY(-3px);
+
+}
+
+/*=========================================
+NAVBAR
+=========================================*/
+
+.menu_container{
+
+    width:86%;
+
+    margin:auto;
+
+    height:82px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/*=========================================
+LOGO
+=========================================*/
+
+.logo_link{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo_link img{
+
+    width:190px;
+
+    transition:.35s;
+
+}
+
+.logo_link img:hover{
+
+    transform:scale(1.05);
+
+}
+/*=========================================
+MENU
+=========================================*/
+
+.menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:38px;
+
+    list-style:none;
+
+}
+
+.menu li{
+
+    position:relative;
+
+}
+
+.menu li a{
+
+    position:relative;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:12px 6px;
+
+    text-decoration:none;
+
+    color:var(--dark);
+
+    font-size:15px;
+
+    font-weight:600;
+
+    letter-spacing:.4px;
+
+    transition:all .35s ease;
+
+}
+
+/* Hover Color */
+
+.menu li a:hover{
+
+    color:var(--primary);
+
+}
+
+/*=========================================
+UNDERLINE
+=========================================*/
+
+.menu li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-8px;
+
+    transform:translateX(-50%);
+
+    width:0;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:linear-gradient(90deg,#0F62FE,#13B5EA);
+
+    transition:width .35s ease;
+
+}
+
+.menu li a:hover::after{
+
+    width:100%;
+
+}
+
+/*=========================================
+ACTIVE MENU
+=========================================*/
+
+.menu li a.active{
+
+    color:var(--primary);
+
+    font-weight:700;
+
+}
+
+.menu li a.active::after{
+
+    width:100%;
+
+}
+
+/* Active Dot */
+
+.menu li a.active::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:-10px;
+
+    transform:translateX(-50%);
+
+    width:7px;
+
+    height:7px;
+
+    border-radius:50%;
+
+    background:#13B5EA;
+
+    box-shadow:0 0 12px rgba(19,181,234,.7);
+
+}
+
+/* Small Hover Animation */
+
+.menu li:hover{
+
+    transform:translateY(-2px);
+
+    transition:.35s;
+
+}
+/*=========================================
+MOBILE MENU
+=========================================*/
+
+.navbar-toggle{
+
+    display:none;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:5px;
+
+}
+
+.icon-bar{
+
+    display:block;
+
+    width:28px;
+
+    height:3px;
+
+    margin:6px 0;
+
+    border-radius:30px;
+
+    background:var(--dark);
+
+    transition:.35s;
+
+}
+
+.navbar-toggle.active .icon-bar:nth-child(1){
+
+    transform:translateY(9px) rotate(45deg);
+
+}
+
+.navbar-toggle.active .icon-bar:nth-child(2){
+
+    opacity:0;
+
+}
+
+.navbar-toggle.active .icon-bar:nth-child(3){
+
+    transform:translateY(-9px) rotate(-45deg);
+
+}
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media(max-width:991px){
+
+    .pattern_bar{
+        display:none;
+    }
+
+    .menu_container{
+
+        width:92%;
+
+        height:72px;
+
+    }
+
+    .logo_link img{
+
+        width:165px;
+
+    }
+
+    .navbar-toggle{
+
+        display:block;
+
+    }
+
+    .menu{
+
+        position:absolute;
+
+        top:100%;
+
+        left:0;
+
+        width:100%;
+
+        background:#fff;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:0;
+
+        display:none;
+
+        padding:20px 0;
+
+        box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+        animation:menuFade .35s ease;
+
+    }
+
+    .navbar-collapse.show .menu{
+
+        display:flex;
+
+    }
+
+    .menu li{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .menu li a{
+
+        width:100%;
+
+        padding:16px 20px;
+
+    }
+
+    .menu li a::after{
+
+        bottom:8px;
+
+    }
+
+    .menu li a.active::before{
+
+        display:none;
+
+    }
+
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media(max-width:576px){
+
+    .menu_container{
+
+        width:94%;
+
+        height:68px;
+
+    }
+
+    .logo_link img{
+
+        width:145px;
+
+    }
+
+    .menu li a{
+
+        font-size:15px;
+
+    }
+
+}
+
+/*=========================================
+MENU ANIMATION
+=========================================*/
+
+@keyframes menuFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

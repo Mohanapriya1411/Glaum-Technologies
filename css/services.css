@@ -1,0 +1,1782 @@
+/*=========================================
+        GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+
+/*=========================================
+            ROOT VARIABLES
+=========================================*/
+:root{
+
+    --primary:#0057D9;
+    --primary-dark:#003A99;
+    --secondary:#0f172a;
+    --accent:#FFC400;
+
+    --white:#ffffff;
+    --light:#f8fafc;
+    --bg:#f4f8fc;
+
+    --text:#1e293b;
+    --text-light:#64748b;
+
+    --border:#e2e8f0;
+
+    --radius:22px;
+
+    --shadow-sm:0 10px 25px rgba(15,23,42,.05);
+    --shadow:0 15px 45px rgba(15,23,42,.08);
+    --shadow-lg:0 25px 60px rgba(37,99,235,.18);
+
+    --transition:.4s ease;
+
+}
+
+
+/*=========================================
+            RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:
+    radial-gradient(circle at top right,#FFF4CC 0%,transparent 35%),
+    radial-gradient(circle at bottom left,#EAF4FF 0%,transparent 35%),
+    var(--bg);
+
+    color:var(--text);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+}
+
+
+/*=========================================
+        COMMON ELEMENTS
+=========================================*/
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+button,
+input,
+textarea{
+    font-family:inherit;
+}
+
+
+/*=========================================
+            CONTAINER
+=========================================*/
+
+.container{
+
+    width:min(1180px,92%);
+    margin:auto;
+
+}
+
+
+/*=========================================
+        SECTION SPACING
+=========================================*/
+
+section{
+
+    position:relative;
+    padding:100px 0;
+
+}
+
+
+/*=========================================
+        SECTION TITLE
+=========================================*/
+
+.section-title,
+.section-header{
+
+    text-align:center;
+    margin-bottom:70px;
+
+}
+
+.section-title span,
+.section-header span{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    background:#FFF4CC;
+
+    color:var(--primary);
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.section-title h1,
+.section-header h1{
+
+    margin-top:22px;
+
+    font-size:65px;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    color:var(--secondary);
+
+}
+
+.section-title p,
+.section-header p{
+
+    max-width:720px;
+
+    margin:22px auto 0;
+
+    font-size:17px;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+}
+
+
+/*=========================================
+        TEXT SELECTION
+=========================================*/
+
+::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+
+/*=========================================
+        SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef3f9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+        to bottom,
+        var(--primary),
+        var(--accent)
+    );
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* =========================================================
+   GLAUM TECHNOLOGIES
+   HERO BANNER
+========================================================= */
+
+#banner {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN HERO
+========================================================= */
+
+.banner {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        url("../images/s3.png")
+        right center
+        no-repeat;
+
+    background-size:contain;
+
+    background-color: #071226;
+}
+
+
+/* =========================================================
+   DARK OVERLAY
+========================================================= */
+
+.banner-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 14, 34, 0.88) 0%,
+            rgba(5, 18, 45, 0.72) 38%,
+            rgba(5, 20, 50, 0.35) 68%,
+            rgba(5, 18, 45, 0.12) 100%
+        );
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   DECORATIVE GLOW — TOP RIGHT
+========================================================= */
+
+.banner::before {
+    content: "";
+
+    position: absolute;
+
+    width: 650px;
+    height: 650px;
+
+    right: -230px;
+    top: -250px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(37, 99, 235, 0.18),
+            rgba(37, 99, 235, 0.04) 45%,
+            transparent 70%
+        );
+
+    filter: blur(8px);
+
+    animation: heroFloatOne 8s ease-in-out infinite;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   DECORATIVE GLOW — BOTTOM LEFT
+========================================================= */
+
+.banner::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 150px;
+
+    left: -200px;
+    bottom: -220px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(30, 100, 220, 0.18),
+            transparent 68%
+        );
+
+    filter: blur(15px);
+
+    animation: heroFloatTwo 10s ease-in-out infinite;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.banner .container {
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 0 50px;
+}
+
+
+/* =========================================================
+   SLIDE
+========================================================= */
+
+.banner_slide {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.banner_text_holder {
+    position: relative;
+
+    width: 100%;
+
+    max-width: 720px;
+
+    color: #ffffff;
+
+    margin-left: 0;
+
+    padding-top: 20px;
+
+    animation:
+        heroContentReveal 1s ease forwards;
+        margin-left: -50px;
+        margin-top: -150px;
+}
+
+
+/* =========================================================
+   HERO SMALL LABEL
+========================================================= */
+
+.banner_text_holder::before {
+    content: "GLAUM TECHNOLOGIES";
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 9px 20px;
+
+    margin-bottom: 24px;
+
+    border-radius: 50px;
+
+    border: 1px solid rgba(255, 193, 7, 0.45);
+
+    background:
+        rgba(255, 193, 7, 0.08);
+
+    color: #FFC107;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 0 25px rgba(255, 193, 7, 0.06);
+}
+
+
+/* =========================================================
+   MAIN HEADING
+========================================================= */
+
+.banner_text_holder h2 {
+    margin: 0 0 18px;
+
+    max-width: 700px;
+
+    color: #ffffff;
+
+    font-size: 60px;
+    line-height: 1.08;
+
+    font-weight: 600;
+
+    letter-spacing: -2px;
+
+    text-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================================
+   SUB HEADING
+========================================================= */
+
+.banner_text_holder h3 {
+    margin: 0 0 22px;
+
+    color: #FFC107;
+
+    font-size: clamp(23px, 2vw, 31px);
+
+    line-height: 1.3;
+
+    font-weight: 600;
+
+    letter-spacing: -0.3px;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.banner_text_holder p {
+    max-width: 620px;
+
+    margin: 0 0 34px;
+
+    color:
+        rgba(255, 255, 255, 0.88);
+
+    font-size: 17px;
+
+    line-height: 1.75;
+
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   HERO BUTTON WRAPPER
+========================================================= */
+
+.hero-buttons {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    flex-wrap: nowrap;
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   COMMON BUTTON
+========================================================= */
+
+.hero-buttons a {
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex: 0 0 auto;
+
+    min-width: 120px;
+
+    height: 50px;
+
+    padding: 0 22px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* =========================================================
+   BUTTON SHINE
+========================================================= */
+
+.hero-buttons a::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -130%;
+
+    width: 80%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            110deg,
+            transparent,
+            rgba(255, 255, 255, 0.45),
+            transparent
+        );
+
+    transform: skewX(-20deg);
+
+    transition:
+        left 0.65s ease;
+
+    pointer-events: none;
+}
+
+
+.hero-buttons a:hover::before {
+    left: 140%;
+}
+
+
+/* =========================================================
+   BUTTON ARROW
+========================================================= */
+
+.hero-buttons a::after {
+    content: "→";
+
+    margin-left: 8px;
+
+    font-size: 17px;
+
+    line-height: 1;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.hero-buttons a:hover::after {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   YELLOW BUTTON
+========================================================= */
+
+.hero-buttons .orange {
+    background: #FFC107;
+
+    color: #071226;
+
+    border: 1px solid #FFC107;
+
+    box-shadow:
+        0 8px 25px rgba(255, 193, 7, 0.22);
+}
+
+
+.hero-buttons .orange:hover {
+    background: #FFB300;
+
+    color: #071226;
+
+    border-color: #FFB300;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 14px 32px rgba(255, 193, 7, 0.35);
+}
+
+
+/* =========================================================
+   WHITE / BLUE BUTTON
+========================================================= */
+
+.hero-buttons .blue_button,
+.hero-buttons .blue {
+    background: #ffffff;
+
+    color: #1565C0;
+
+    border: 1px solid #ffffff;
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.14);
+}
+
+
+.hero-buttons .blue_button:hover,
+.hero-buttons .blue:hover {
+    background: #1565C0;
+
+    color: #ffffff;
+
+    border-color: #1565C0;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 14px 30px rgba(21, 101, 192, 0.35);
+}
+
+
+/* =========================================================
+   SUBTLE BOTTOM LIGHT
+========================================================= */
+
+.banner_text_holder {
+    isolation: isolate;
+}
+
+
+.banner_text_holder > * {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes heroContentReveal {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(35px);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes heroFloatOne {
+
+    0%,
+    100% {
+        transform:
+            translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform:
+            translate3d(-25px, 25px, 0);
+    }
+}
+
+
+@keyframes heroFloatTwo {
+
+    0%,
+    100% {
+        transform:
+            translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform:
+            translate3d(25px, -25px, 0);
+    }
+}
+
+
+/* =========================================================
+   LARGE DESKTOP — 1920 × 1080
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .banner .container {
+        max-width: 1450px;
+
+        padding:
+            0 60px;
+    }
+
+    .banner_text_holder {
+        max-width: 720px;
+    }
+
+    .banner_text_holder h2 {
+        font-size: 68px;
+    }
+
+    .banner_text_holder h3 {
+        font-size: 31px;
+    }
+
+    .banner_text_holder p {
+        font-size: 18px;
+    }
+
+    .hero-buttons a {
+        min-width: 125px;
+
+        height: 52px;
+
+        padding:
+            0 24px;
+    }
+}
+
+
+/* =========================================================
+   1366px – 1599px
+========================================================= */
+
+@media (min-width: 1200px) and (max-width: 1599px) {
+
+    .banner .container {
+        max-width: 1250px;
+
+        padding:
+            0 40px;
+    }
+
+    .banner_text_holder {
+        max-width: 650px;
+    }
+
+    .banner_text_holder h2 {
+        font-size: 56px;
+    }
+
+    .banner_text_holder h3 {
+        font-size: 27px;
+    }
+
+    .banner_text_holder p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        gap: 11px;
+    }
+
+    .hero-buttons a {
+        min-width: 112px;
+
+        height: 48px;
+
+        padding:
+            0 18px;
+
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================================
+   TABLET — 992px
+========================================================= */
+
+@media (max-width: 1199px) {
+
+    .banner {
+        min-height: 90vh;
+
+        background-position:
+            center center;
+    }
+
+    .banner_slide {
+        min-height: 90vh;
+    }
+
+    .banner .container {
+        padding:
+            0 35px;
+    }
+
+    .banner_text_holder {
+        max-width: 650px;
+    }
+
+    .banner_text_holder h2 {
+        font-size: 50px;
+    }
+
+    .banner_text_holder h3 {
+        font-size: 25px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-buttons a {
+        min-width: 110px;
+
+        padding:
+            0 17px;
+
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================================
+   TABLET / SMALL LAPTOP
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .banner {
+        min-height: 85vh;
+
+        background-position:
+            65% center;
+    }
+
+    .banner_slide {
+        min-height: 85vh;
+    }
+
+    .banner-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(4, 14, 34, 0.92) 0%,
+                rgba(5, 18, 45, 0.80) 55%,
+                rgba(5, 18, 45, 0.58) 100%
+            );
+    }
+
+    .banner .container {
+        padding:
+            0 30px;
+    }
+
+    .banner_text_holder {
+        max-width: 620px;
+    }
+
+    .banner_text_holder h2 {
+        font-size: 46px;
+
+        letter-spacing:
+            -1.3px;
+    }
+
+    .banner_text_holder h3 {
+        font-size: 23px;
+    }
+
+    .banner_text_holder p {
+        font-size: 16px;
+
+        max-width: 560px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-buttons a {
+        min-width: 125px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE — 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .banner {
+        min-height: auto;
+
+        background-position:
+            65% center;
+    }
+
+    .banner_slide {
+        min-height: auto;
+
+        padding:
+            110px 0 80px;
+
+        justify-content:
+            center;
+
+        text-align:
+            center;
+    }
+
+    .banner .container {
+        padding:
+            0 20px;
+    }
+
+    .banner-overlay {
+        background:
+            linear-gradient(
+                180deg,
+                rgba(4, 14, 34, 0.86) 0%,
+                rgba(5, 18, 45, 0.90) 60%,
+                rgba(5, 18, 45, 0.94) 100%
+            );
+    }
+
+    .banner_text_holder {
+        width: 100%;
+
+        max-width: 650px;
+
+        margin:
+            0 auto;
+
+        padding:
+            0;
+    }
+
+    .banner_text_holder::before {
+        padding:
+            8px 16px;
+
+        margin-bottom:
+            20px;
+
+        font-size:
+            10px;
+
+        letter-spacing:
+            1.5px;
+    }
+
+    .banner_text_holder h2 {
+        font-size:
+            38px;
+
+        line-height:
+            1.12;
+
+        letter-spacing:
+            -0.8px;
+    }
+
+    .banner_text_holder h3 {
+        font-size:
+            21px;
+
+        margin-bottom:
+            18px;
+    }
+
+    .banner_text_holder p {
+        font-size:
+            15px;
+
+        line-height:
+            1.7;
+
+        margin:
+            0 auto 28px;
+    }
+
+    .hero-buttons {
+        justify-content:
+            center;
+
+        flex-wrap:
+            wrap;
+
+        gap:
+            11px;
+    }
+
+    .hero-buttons a {
+        min-width:
+            135px;
+
+        height:
+            47px;
+
+        padding:
+            0 18px;
+
+        font-size:
+            13px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .banner {
+        background-position:
+            68% center;
+    }
+
+    .banner_slide {
+        padding:
+            95px 0 65px;
+    }
+
+    .banner .container {
+        padding:
+            0 18px;
+    }
+
+    .banner_text_holder h2 {
+        font-size:
+            31px;
+    }
+
+    .banner_text_holder h3 {
+        font-size:
+            18px;
+    }
+
+    .banner_text_holder p {
+        font-size:
+            14px;
+    }
+
+    .hero-buttons {
+        display:
+            grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap:
+            10px;
+    }
+
+    .hero-buttons a {
+        width:
+            100%;
+
+        min-width:
+            0;
+
+        height:
+            46px;
+
+        padding:
+            0 10px;
+
+        font-size:
+            12px;
+    }
+
+    .hero-buttons a::after {
+        margin-left:
+            5px;
+
+        font-size:
+            14px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .banner_text_holder h2 {
+        font-size:
+            28px;
+    }
+
+    .banner_text_holder h3 {
+        font-size:
+            17px;
+    }
+
+    .hero-buttons {
+        grid-template-columns:
+            1fr;
+    }
+
+    .hero-buttons a {
+        width:
+            100%;
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .banner::before,
+    .banner::after,
+    .banner_text_holder,
+    .hero-buttons a {
+        animation:
+            none;
+
+        transition:
+            none;
+    }
+}
+/*=========================================
+            SERVICES SECTION
+=========================================*/
+
+.services-section{
+    padding:100px 8%;
+    background:linear-gradient(180deg,#F8FBFF 0%,#FFFFFF 100%);
+}
+
+.services-section .container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/*=========================================
+            SECTION HEADER
+=========================================*/
+
+.section-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-header span{
+    display:inline-block;
+    padding:8px 18px;
+    background:#EAF4FF;
+    color:#0057B8;
+    font-size:14px;
+    font-weight:700;
+    border-radius:30px;
+    letter-spacing:2px;
+    margin-bottom:18px;
+}
+
+.section-header h2{
+    font-size:42px;
+    color:#0F172A;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.section-header p{
+    max-width:700px;
+    margin:auto;
+    color:#64748B;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/*=========================================
+            SERVICES GRID
+=========================================*/
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+/*=========================================
+            SERVICE CARD
+=========================================*/
+
+.service-card{
+
+    position:relative;
+
+    background:#fff;
+
+    padding:40px 35px;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(0,87,184,.08);
+
+    transition:.45s;
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,.06),
+        0 2px 8px rgba(15,23,42,.04);
+
+}
+
+/* Premium Top Border */
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:5px;
+
+    background:linear-gradient(90deg,#0057B8,#00B8FF);
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.45s;
+
+}
+
+/* Decorative Circle */
+
+.service-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:170px;
+    height:170px;
+
+    border-radius:6%;
+
+    background:rgba(0,87,184,.05);
+
+    right:-70px;
+    top:-70px;
+
+    transition:.5s;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+        0 25px 55px rgba(0,87,184,.16),
+        0 10px 20px rgba(15,23,42,.08);
+
+}
+
+.service-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.service-card:hover::after{
+
+    transform:scale(1.2);
+
+}
+
+/*=========================================
+            ICON
+=========================================*/
+
+.service-icon{
+
+    width:50px;
+    height:50px;
+
+    border-radius:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#0057B8,#00B8FF);
+
+    color:#fff;
+
+    font-size:20px;
+
+    margin-bottom:28px;
+
+    box-shadow:0 18px 35px rgba(0,87,184,.22);
+
+    transition:all .8s ease;
+
+}
+
+/*=========================================
+        PREMIUM HOVER EFFECT
+=========================================*/
+
+.service-card:hover .service-icon{
+
+    transform:rotate(360deg) scale(1.1);
+
+    box-shadow:0 25px 45px rgba(0,87,184,.35);
+    
+
+}
+/*=========================================
+        ICON HOVER COLOR
+=========================================*/
+
+
+.service-card:hover .service-icon{
+    background:#FFC107;
+    color:#0057B8;
+    transform:rotate(360deg) scale(1.1);
+}
+/*=======
+==================================
+            TITLE
+=========================================*/
+
+.service-card h3{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+    line-height:1.4;
+
+    margin-bottom:18px;
+
+    transition:.4s;
+
+}
+
+/* Heading Blue */
+
+.service-card:hover h3{
+
+    color:#0057B8;
+
+}
+
+/*=========================================
+            DESCRIPTION
+=========================================*/
+
+.service-text,
+.service-more p{
+
+    color:#64748B;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+}
+
+.service-text{
+
+    margin-bottom:15px;
+
+}
+
+/* Hidden Content */
+
+.service-more{
+
+    overflow:hidden;
+
+    max-height:0;
+
+    transition:max-height .5s ease;
+
+}
+
+.service-card.active .service-more{
+
+    max-height:320px;
+
+}   
+/*=========================================
+            READ MORE BUTTON
+=========================================*/
+
+.service-btn{
+
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    margin-top:20px;
+
+    background:transparent;
+
+    border:none;
+
+    color:#0057B8;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.4s ease;
+
+}
+
+.service-btn span{
+
+    position:relative;
+
+}
+
+.service-btn span::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-4px;
+
+    width:0;
+
+    height:2px;
+
+    background:#0057B8;
+
+    transition:.4s ease;
+
+}
+
+.service-btn:hover span::after{
+
+    width:100%;
+
+}
+
+.service-btn i{
+
+    transition:.4s ease;
+
+}
+
+.service-btn:hover{
+
+    color:#003F87;
+
+}
+
+.service-btn:hover i{
+
+    transform:translateX(8px);
+
+}
+
+/*=========================================
+        READ LESS
+=========================================*/
+
+.service-card.active .service-btn i{
+
+    transform:rotate(90deg);
+
+}
+
+/*=========================================
+        CARD HOVER EFFECT
+=========================================*/
+
+.service-card:hover .service-text{
+
+    color:#475569;
+
+}
+
+.service-card:hover{
+
+    border-color:rgba(0,87,184,.15);
+
+}
+
+/*=========================================
+        SMOOTH ANIMATION
+=========================================*/
+
+.service-card{
+
+    animation:fadeUp .8s ease both;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.section-header h2{
+
+font-size:36px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.services-section{
+
+padding:80px 6%;
+
+}
+
+.section-header{
+
+margin-bottom:50px;
+
+}
+
+.section-header span{
+
+font-size:13px;
+
+padding:7px 16px;
+
+}
+
+.section-header h2{
+
+font-size:30px;
+
+}
+
+.section-header p{
+
+font-size:15px;
+
+line-height:1.8;
+
+}
+
+.service-card{
+
+padding:30px 25px;
+
+border-radius:20px;
+
+}
+
+.service-icon{
+
+width:70px;
+
+height:70px;
+
+font-size:26px;
+
+}
+
+.service-card h3{
+
+font-size:22px;
+
+}
+
+.service-text,
+.service-more p{
+
+font-size:15px;
+
+}
+
+.service-btn{
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.services-grid{
+
+gap:25px;
+
+}
+
+.service-card{
+
+padding:25px 20px;
+
+}
+
+.service-icon{
+
+width:65px;
+
+height:65px;
+
+font-size:24px;
+
+margin-bottom:20px;
+
+}
+
+.section-header h2{
+
+font-size:26px;
+
+}
+
+.section-header p{
+
+font-size:14px;
+
+}
+
+}
+html{
+    scroll-behavior:smooth;
+}
+
+/* Highlight Animation */
+.service-card.service-highlight{
+    position: relative;
+    animation: serviceGlow 2.5s ease;
+    border:2px solid #00AEEF;
+    box-shadow:0 0 30px rgba(0,174,239,.45);
+    transform:scale(1.03);
+    z-index:10;
+}
+
+@keyframes serviceGlow{
+
+    0%{
+        transform:scale(.95);
+        opacity:.7;
+    }
+
+    50%{
+        transform:scale(1.04);
+        box-shadow:0 0 40px rgba(0,174,239,.6);
+    }
+
+    100%{
+        transform:scale(1);
+        box-shadow:0 0 0 rgba(0,174,239,0);
+    }
+
+}

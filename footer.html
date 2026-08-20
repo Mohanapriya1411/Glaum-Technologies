@@ -1,0 +1,293 @@
+<!-- ==========================================
+                FOOTER START
+========================================== -->
+
+<footer class="footer">
+
+    <div class="footer-top-line"></div>
+
+    <div class="footer-wrapper">
+
+        <div class="footer-grid">
+
+            <!-- Brand -->
+
+            <div class="footer-brand">
+
+                <a href="index.html">
+                    <img src="images/glaum_technologies_logo.png"
+                         alt="GLAUM Technologies"
+                         class="footer-logo">
+                </a>
+
+                <p class="footer-desc">
+                    GLAUM Technologies helps businesses grow through innovative
+                    web solutions, UI/UX design, digital marketing, branding
+                    and scalable software development.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://wa.me/919944400815"
+                       target="_blank"
+                       aria-label="WhatsApp">
+
+                        <i class="fab fa-whatsapp"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Products</a></li>
+
+                    <li><a href="services.html">Services</a></li>
+
+                    <li><a href="portfolio.html">Portfolio</a></li>
+
+                    <li><a href="about-us.html">About Us</a></li>
+
+                    <li><a href="contact-us.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Services -->
+
+            <div class="footer-services">
+
+                <h3>Services</h3>
+
+                <ul>
+
+                    <li><a href="#">Web Application Development</a></li>
+
+                    <li><a href="#">Website Design</a></li>
+
+                    <li><a href="#">Domain Registration</a></li>
+
+                    <li><a href="#">Digital Marketing</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <ul>
+
+                    <li>
+
+                        <strong>Office</strong>
+
+                        <p>
+                            Kulithalai,<br>
+                            Karur - 639104,<br>
+                            Tamil Nadu, India.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Phone</strong>
+
+                        <p>+91 87786 08389</p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Email</strong>
+
+                        <p>support@glaum.in</p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Website</strong>
+
+                        <p>www.glaum.in</p>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 GLAUM Technologies. All Rights Reserved.
+            </p>
+
+            <div class="footer-policy">
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">Terms & Conditions</a>
+
+                <a href="#">Sitemap</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ==========================================
+            FLOATING CHAT BUTTON
+========================================== -->
+
+<div class="chat-toggle" onclick="openChat()">
+
+    <span class="chat-text">
+
+        Can I Assist You?
+
+    </span>
+
+    <div class="chat-avatar">
+
+        <img src="images/AIass.png" alt="Assistant">
+
+        <span class="online-status"></span>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+            CHAT WINDOW
+========================================== -->
+
+<div class="chat-box" id="chatBox">
+
+    <div class="chat-header">
+
+        <div class="chat-user">
+
+            <img src="images/AIass.png" alt="Assistant">
+
+            <div>
+
+                <h4>GLAUM Technologies</h4>
+
+                <small>● Online</small>
+
+            </div>
+
+        </div>
+
+        <button class="close-chat" onclick="closeChat()">
+
+            &times;
+
+        </button>
+
+    </div>
+
+    <!-- User Form -->
+
+    <div class="chat-body" id="userForm">
+
+        <img src="images/glaum_technologies_logo.png"
+             class="chat-logo"
+             alt="Logo">
+
+        <h3>Before we chat...</h3>
+
+        <p>Please enter your details.</p>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name">
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email">
+
+        <textarea
+            id="message"
+            rows="4"
+            placeholder="Type your message..."></textarea>
+
+        <button onclick="startChat()">
+
+            Start Chat →
+
+        </button>
+
+    </div>
+
+    <!-- Chat -->
+
+    <div class="ai-chat" id="aiChat">
+
+        <div id="chatMessages"></div>
+
+        <div id="typingIndicator" class="typing">
+
+            GLAUM Assistant is typing...
+
+        </div>
+
+        <div class="chat-input">
+
+            <input
+                id="userInput"
+                type="text"
+                placeholder="Type your message...">
+
+            <button onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

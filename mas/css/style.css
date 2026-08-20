@@ -1,0 +1,365 @@
+.header-address p{
+    font-size: 12px !important;
+}
+#logo-img{
+    width: 150px !important
+}
+.second-footer p, .second-footer ul li{
+    font-size: 13px
+} 
+.ttm-btn.ttm-btn-size-md i {
+    height: 11px;
+    line-height: 11px;
+    right: 12px;
+}
+.ttm-client-logo-tooltip img{
+    width: 100%
+}
+.text-center{
+    text-align: center 
+}
+.mt{
+    margin-top: 70px
+}
+.mt100{
+    margin-top: -80px
+}
+.img-full-size{
+    width: 100%;
+    height: 100%;
+}
+.padding-2a{
+    padding-top: 65px;
+    padding-right: 50px;
+    padding-bottom: 65px;
+    text-align: justify;
+}
+.about-info{
+    text-align: justify
+}
+.ml-110a{
+    margin-right: -110px
+}
+.box-img{
+    height: 250px;
+    border-bottom: 1px dashed #003945;
+    background-color: #ffffff;
+}
+.box-content-style {
+    padding: 0px 20px 20px;
+    background-color: #fff;
+    line-height: 23px;
+    font-size: 13px;
+
+}
+.featured-box.box-content-style .featured-icon {
+    display: inline-block;
+    text-align: center;
+    float: right;
+    margin-top: -20px;
+    margin-bottom: 5px !important;
+}
+.product-box1 .featured-thumbnail{
+    height: 250px !important;
+}
+.featured-item.ttm-team-view-topimage .content-post.content-team-post {
+    padding: 0px !important;
+    box-shadow: none!important;
+}
+.product-box1.featured-item .content-post .content-post-desc {
+    background-color:  #ebebeb !important;
+    margin: 0px !important;
+}
+.product-box1 .featured-team-item{
+    box-shadow: none!important;
+}
+.icon-boxStyle{
+    width: 50px !important;
+    height: 50px !important;
+    line-height: 50px !important;
+    border-top-left-radius: 15px !important;
+    border-radius: 2px;
+    border-bottom-right-radius: 15px !important;
+}
+.brand-tab ul.tabs li {
+    margin-top: 0px !important;
+}
+.brand-tab ul.tabs li a {
+    display: block;
+    padding: 15px 30px 15px 20px !important;
+    position: relative;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    background-color: #fff !important;
+    text-transform: capitalize !important;
+    text-align: left;
+    color: #003945 !important;
+    letter-spacing: 0px !important;
+}
+.brand-tab ul.tabs li.active a, .brand-tab ul.tabs li:hover a{
+    background-color: #ec4847 !important;
+    color:#fff !important 
+}
+.brand-tab-content .intro-content{
+    background-color:  #ebebeb;
+}
+.ttm-box-seperator.style2.row {
+    margin-top: 0px !important ;
+}
+.brand-tab-content .ttm-team-details-list li {
+    padding: 0px;
+    font-size: 15px;
+    line-height: 24px;
+}
+.brand-tab-content .featured-thumbnail{
+    height: 230px;
+}
+/* .banner1{
+    background-color: rgba(0, 0, 0, 0.55);
+    background: linear-gradient(
+    rgba(0, 57, 69, 0.55),
+    rgba(0, 57, 69, 0.55)), url("https://ammc.com/wp-content/uploads/2017/02/Omron-Products.jpg") !important;
+    background-position: center center !important;
+    background-size: cover !important
+} */
+li:first-child .slotholder .tp-bgimg:after {
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: linear-gradient(to bottom right,rgba(0, 57, 69, 1),rgba(0, 57, 69, 0.4));
+}
+li:nth-child(2) .slotholder .tp-bgimg:after{
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: linear-gradient(to bottom right,rgba(0, 57, 69, 0.1),rgba(0, 57, 69, 0.4));
+}
+.omron-banner{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.8), rgba(236, 72, 71, 0.3)), url("../images/bg-image/omron-banner.jpg")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.schneider-banner{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.2)), url("../images/bg-image/schneider-banner.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.delta-banner{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.2)), url("../images/bg-image/delta-banner.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mitsubishi-banner{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.2)), url("../images/bg-image/mitsubishi-banner.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mas-automation-product-banner1{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.1)), url("../images/bg-image/mas-automation-product-banner1.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mas-automation-product-banner2{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.3)), url("../images/bg-image/mas-automation-product-banner2.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mas-automation-product-banner3{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.1)), url("../images/bg-image/mas-automation-product-banner3.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mas-automation-product-banner4{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.1)), url("../images/bg-image/mas-automation-product-banner4.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.mas-automation-product-banner5{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.1)), url("../images/bg-image/mas-automation-product-banner5.png")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.contact-banner{
+    background: linear-gradient(to right, rgba(0, 57, 69, 0.9), rgba(236, 72, 71, 0.2)), url("../images/bg-image/mas-automation-contact-banner.jpg")!important;
+    background-position: 0% 0%, center center !important ;
+    background-repeat: repeat, no-repeat !important ;
+    background-size: cover !important ;
+}
+.box1{
+    border-radius: 3px !important;
+    border-top-left-radius: 100px !important;
+    background:#FFFFFF;
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.06);
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    padding: 30px;
+    text-align: center;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    position: relative;
+    margin-bottom: 30px;
+}
+.box2{
+    border-radius: 3px !important;
+    background:#FFFFFF;
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.06);
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    padding: 30px;
+    text-align: center;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    position: relative;
+    margin-bottom: 30px;
+}
+.box3{
+    border-radius: 3px !important;
+    border-top-right-radius: 100px !important;
+    background:#FFFFFF;
+    box-shadow: 0 2px 48px 0 rgba(0, 0, 0, 0.06);
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    padding: 30px;
+    text-align: center;
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    position: relative;
+    margin-bottom: 30px;
+}
+.featured-box.box2:hover, .featured-box.box1:hover, .featured-box.box3:hover {
+    background: linear-gradient(to bottom right,rgb(0, 57, 69),rgba(236, 72, 71, 0.5));
+    color:  azure;
+    cursor: pointer;
+}
+.productB{
+    border: 2px solid #f3f7f9;
+}
+/* Circle hover effect
+-------------------------------------------------- */
+
+.t-circle-img{
+    max-width: 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin-top: 15px !important;
+}
+.t-circle-container {
+    position: relative;
+    display: block;
+    width: 70px;
+    margin: 70px auto;
+}
+
+.t-circle-icon {
+    display: block;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    background: rgba(236, 72, 71, 0.8);
+    -webkit-transition: 5s ease;
+    transition: 5s ease;
+    position: absolute;
+    top: 0px;
+    text-align: center;
+}
+
+.t-circle-container .delay1 {
+    -webkit-animation: waves 5.4s linear infinite;
+    animation: waves 5.4s linear infinite;
+    -webkit-animation-delay: 0s;
+    animation-delay: 0s;
+}
+
+.t-circle-container .delay2 {
+    -webkit-animation: waves 5.4s linear 2.1s forwards infinite;
+    animation: waves 5.4s linear 2.1s forwards infinite;
+}
+
+.t-circle-container .delay3 {
+    -webkit-animation: waves 5.4s linear 3.2s forwards infinite;
+    animation: waves 5.4s linear 3.2s forwards infinite;
+}
+
+.t-circle-container .delay4 {
+    -webkit-animation: waves 5.4s linear 4.3s forwards infinite;
+    animation: waves 5.4s linear 4.3s forwards infinite;
+}
+.t-circle-container .circle {
+    display: block;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 1px solid rgba(236, 72, 71, 0.8);
+    -webkit-transition: 5s ease;
+    transition: 5s ease;
+    position: absolute;
+    top: 0px;
+}
+@-webkit-keyframes waves {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        -webkit-transform: scale(4);
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+@keyframes waves {
+    0% {
+        transform: scale(1);
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(4);
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+
+/* Resposive view */
+
+@media only screen and  (max-width: 600px){
+.product-vertical-banner{
+    display: none;
+}
+.t-circle-container, .t-circle-icon, .t-circle-container .circle{
+    width: 40px;
+    height: 40px;
+}
+.t-circle-img{
+    max-width: 25px !important;
+    margin-top: 10px !important;
+}
+}

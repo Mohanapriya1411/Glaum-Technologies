@@ -1,0 +1,1062 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   ROOT
+========================================== */
+
+:root{
+
+    --primary:#0F62FE;
+    --secondary:#1E293B;
+    --accent:#FF9800;
+
+    --white:#ffffff;
+    --black:#111827;
+
+    --text:#475569;
+
+    --border:#E5E7EB;
+
+    --bg:#F8FAFC;
+
+    --shadow:0 15px 45px rgba(0,0,0,.08);
+
+    --radius:18px;
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--bg);
+
+    color:var(--black);
+
+    overflow-x:hidden;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================
+   COMMON
+========================================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+section{
+
+    padding:90px 0;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+#banner{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(rgba(15,98,254,.80),
+
+    rgba(15,98,254,.70)),
+
+    url("../images/banner\ 1.png") center/cover no-repeat;
+
+}
+
+.banner{
+
+    min-height:620px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.banner_text_holder{
+
+    width:100%;
+
+    max-width:760px;
+
+    color:#fff;
+
+    text-align:left;
+
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    background:#ffffff22;
+
+    backdrop-filter:blur(12px);
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    margin-bottom:20px;
+
+    font-size:.9rem;
+
+    letter-spacing:1px;
+
+    font-weight:600;
+
+}
+
+.banner_text_holder h2{
+
+    font-size:3rem;
+
+    line-height:1.2;
+
+    margin-bottom:18px;
+
+}
+
+.banner_text_holder h3{
+
+    font-size:1.8rem;
+
+    color:#FFD54F;
+
+    margin-bottom:18px;
+
+}
+
+.banner_text_holder p{
+
+    font-size:1.05rem;
+
+    color:#F1F5F9;
+
+    margin-bottom:35px;
+
+    max-width:650px;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:16px;
+
+    flex-wrap:wrap;
+
+}
+
+.readmore{
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.orange{
+
+    background:#FF9800;
+
+    color:#fff;
+
+}
+
+.orange:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 30px rgba(255,152,0,.35);
+
+}
+
+.blue{
+
+    background:#fff;
+
+    color:#0F62FE;
+
+}
+
+.blue:hover{
+
+    background:#0F62FE;
+
+    color:#fff;
+
+}
+/*=========================================
+PURCHASE SECTION
+=========================================*/
+
+.purchase-section{
+    margin-top:-90px;
+    position:relative;
+    z-index:10;
+}
+
+.purchase-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+/*=========================================
+FORM CARD
+=========================================*/
+
+.purchase-form-card{
+
+    background:#fff;
+
+    border-radius:28px;
+
+    padding:45px;
+
+    box-shadow:0 20px 60px rgba(15,23,42,.12);
+
+    border:1px solid rgba(226,232,240,.8);
+
+}
+
+.card-header{
+
+    margin-bottom:35px;
+
+}
+
+.card-header h3{
+
+    font-size:32px;
+
+    color:var(--secondary);
+
+    margin-bottom:12px;
+
+    font-weight:700;
+
+}
+
+.card-header p{
+
+    color:var(--gray);
+
+    line-height:28px;
+
+}
+
+/* ==========================
+        DEMO FORM
+========================== */
+
+#demo_form{
+    width:100%;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-bottom:25px;
+}
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-box label{
+    font-size:15px;
+    font-weight:600;
+    color:#1E293B;
+    margin-bottom:10px;
+}
+
+.input-field{
+    display:flex;
+    align-items:center;
+    background:#fff;
+    border:1px solid #D8E2F0;
+    border-radius:12px;
+    padding:0 16px;
+    height:58px;
+    transition:.3s;
+}
+
+.input-field:hover,
+.input-field:focus-within{
+    border-color:#0057B8;
+    box-shadow:0 0 0 4px rgba(0,87,184,.08);
+}
+
+.input-field i{
+    color:#0057B8;
+    font-size:18px;
+    width:22px;
+    text-align:center;
+    margin-right:12px;
+    flex-shrink:0;
+}
+
+.input-field input,
+.input-field select,
+.input-field textarea{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:15px;
+    color:#1E293B;
+    font-family:inherit;
+}
+
+.input-field input::placeholder,
+.input-field textarea::placeholder{
+    color:#94A3B8;
+}
+
+.input-field select{
+    cursor:pointer;
+    appearance:none;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+}
+
+.textarea-box{
+    margin-bottom:25px;
+}
+
+.input-field.textarea{
+    align-items:flex-start;
+    height:auto;
+    padding:16px;
+}
+
+.input-field.textarea i{
+    margin-top:4px;
+}
+
+.input-field textarea{
+    resize:none;
+    min-height:170px;
+}
+
+.captcha-box{
+    margin-bottom:30px;
+}
+
+.button-group{
+    display:flex;
+    justify-content:flex-start;
+}
+
+.submit-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:#0057B8;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    padding:16px 34px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    background:#FFC107;
+    color:#000;
+    transform:translateY(-3px);
+}
+
+@media(max-width:768px){
+
+    .form-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .button-group{
+        justify-content:center;
+    }
+
+}
+/*=========================================
+CONTACT CARD
+=========================================*/
+
+.contact-card{
+
+    background:linear-gradient(135deg,#0B5ED7,#0F172A);
+
+    color:#fff;
+
+    border-radius:28px;
+
+    padding:40px;
+
+    position:sticky;
+
+    top:110px;
+
+    overflow:hidden;
+
+}
+
+.contact-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    right:-80px;
+
+    top:-80px;
+
+}
+
+.contact-title{
+
+    margin-bottom:35px;
+
+    position:relative;
+
+}
+
+.contact-title h3{
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+}
+
+.contact-title p{
+
+    color:#E2E8F0;
+
+    line-height:28px;
+
+}
+
+.contact-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    margin-bottom:28px;
+
+    position:relative;
+
+}
+
+.contact-item i{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:20px;
+
+}
+
+.contact-item h4{
+
+    margin-bottom:8px;
+
+    font-size:18px;
+
+}
+
+.contact-item p{
+
+    color:#E2E8F0;
+
+    line-height:28px;
+
+}
+/*=========================================
+OBJECTIVES SECTION
+=========================================*/
+
+.objectives{
+    background:#ffffff;
+    padding:100px 0;
+}
+
+.objectives-wrapper{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    align-items:center;
+    gap:60px;
+}
+
+.section-subtitle{
+    display:inline-block;
+    color:var(--primary);
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.objectives-content h2{
+    font-size:42px;
+    line-height:1.3;
+    color:var(--secondary);
+    margin-bottom:20px;
+}
+
+.objectives-content p{
+    font-size:17px;
+    color:var(--gray);
+    line-height:32px;
+    margin-bottom:30px;
+}
+
+.feature-list{
+    list-style:none;
+    margin-bottom:40px;
+}
+
+.feature-list li{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:18px;
+    font-size:17px;
+    color:var(--secondary);
+    font-weight:500;
+}
+
+.feature-list i{
+    color:#00C853;
+    font-size:20px;
+}
+
+.objectives-image img{
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(0,0,0,.15);
+}
+
+/*=========================================
+CTA SECTION
+=========================================*/
+
+.cta-section{
+    padding:90px 0;
+    background:linear-gradient(135deg,#0B5ED7,#0F172A);
+}
+
+.cta-card{
+    text-align:center;
+    color:#fff;
+    max-width:900px;
+    margin:auto;
+}
+
+.cta-card h2{
+    font-size:46px;
+    margin-bottom:20px;
+}
+
+.cta-card p{
+    font-size:18px;
+    line-height:34px;
+    color:#E2E8F0;
+    margin-bottom:35px;
+}
+
+.cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/*=========================================
+HOVER EFFECTS
+=========================================*/
+
+.purchase-form-card,
+.contact-card,
+.objectives-image img{
+    transition:.4s ease;
+}
+
+.purchase-form-card:hover{
+    transform:translateY(-8px);
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+}
+
+.objectives-image img:hover{
+    transform:scale(1.03);
+}
+
+/*=========================================
+CUSTOM SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#EEF2F7;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--gradient);
+    border-radius:20px;
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:1100px){
+
+    .purchase-grid{
+        grid-template-columns:1fr;
+    }
+
+    .objectives-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .contact-card{
+        position:static;
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+        padding:70px 0;
+    }
+
+    .hero{
+        min-height:600px;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:17px;
+        line-height:30px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .card-header h3{
+        font-size:28px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .purchase-form-card{
+        padding:30px;
+    }
+
+    .contact-card{
+        padding:30px;
+    }
+
+    .objectives-content h2{
+        font-size:34px;
+    }
+
+    .cta-card h2{
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .container{
+        width:92%;
+    }
+
+    .hero{
+        min-height:520px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .button-group{
+        justify-content:center;
+    }
+
+    .submit-btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    .cta-buttons{
+        flex-direction:column;
+    }
+
+    .cta-buttons a{
+        width:100%;
+    }
+
+}
+
+/*=========================================
+FADE ANIMATION
+=========================================*/
+
+.fade-up{
+    animation:fadeUp .8s ease both;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+#demoerrorMsg{
+    margin-bottom:20px;
+}
+
+.alert{
+    padding:14px 18px;
+    border-radius:8px;
+    font-size:15px;
+    font-weight:500;
+}
+
+.alert-danger{
+    background:#ffeaea;
+    color:#d90429;
+    border:1px solid #ffb3b3;
+}
+
+.alert i{
+    margin-right:8px;
+}
+/*=========================================
+        SECTION TITLE
+=========================================*/
+
+.section-title{
+    text-align: center;
+    max-width: 700px;
+    margin: 15px auto 60px;
+    padding: 0 20px;
+
+}
+
+.section-title span{
+    display: inline-block;
+    background: linear-gradient(135deg, #FFC107, #FFD54F);
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 8px 20px;
+    border-radius: 30px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.25);
+}
+
+.section-title h2{
+    font-size: 42px;
+    font-weight: 700;
+    color: #1F2937;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.section-title h2::after{
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(to right, #FFC107, #FF9800);
+    margin: 18px auto 0;
+    border-radius: 50px;
+}
+
+.section-title p{
+    font-size: 17px;
+    color: #6B7280;
+    line-height: 1.8;
+    max-width: 620px;
+    margin: 25px auto 0;
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media (max-width:991px){
+
+    .section-title{
+        margin-bottom:50px;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .section-title p{
+        font-size:16px;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .section-title span{
+        font-size:12px;
+        padding:7px 18px;
+    }
+
+    .section-title h2{
+        font-size:28px;
+    }
+
+    .section-title p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+}
+/*=========================================
+CTA BUTTONS
+=========================================*/
+
+.cta-buttons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+/* Common Button Style */
+
+.cta-buttons a{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:190px;
+    height:56px;
+    padding:0 32px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    transition:all .35s ease;
+    overflow:hidden;
+    z-index:1;
+}
+
+/*=========================================
+PRIMARY BUTTON
+=========================================*/
+
+.btn-primary{
+    color:#195ad4;
+
+  
+}
+
+.btn-primary::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg,#3B82F6,#2563EB);
+    opacity:0;
+    transition:.35s;
+    z-index:-1;
+}
+
+.btn-primary:hover{
+    transform:translateY(-4px);
+   
+}
+
+.btn-primary:hover::before{
+    opacity:1;
+}
+
+/*=========================================
+SECONDARY BUTTON
+=========================================*/
+
+.btn-secondary{
+    background:#fff;
+    color:#2563EB;
+    border:2px solid #2563EB;
+}
+
+.btn-secondary::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:0;
+    height:100%;
+    background:#2563EB;
+    transition:.35s ease;
+    z-index:-1;
+}
+
+.btn-secondary:hover{
+    color:#fff;
+    transform:translateY(-4px);
+    box-shadow:0 18px 35px rgba(37,99,235,.18);
+}
+
+.btn-secondary:hover::before{
+    width:100%;
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media (max-width:768px){
+
+    .cta-buttons{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .cta-buttons a{
+        width:100%;
+    }
+
+}

@@ -1,0 +1,1582 @@
+/*====================================
+DAYBOOK PAGE
+====================================*/
+
+:root{
+
+    --primary:#2563eb;
+    --secondary:#0f172a;
+    --accent:#38bdf8;
+    --bg:#f8fafc;
+    --white:#ffffff;
+    --text:#334155;
+    --border:#e2e8f0;
+    --shadow:0 20px 60px rgba(15,23,42,.10);
+
+}
+
+body{
+
+    background:var(--bg);
+    font-family:'Poppins',sans-serif;
+    color:var(--text);
+
+}
+
+
+/*====================================
+COMMON
+====================================*/
+
+.container{
+
+    width:min(1200px,92%);
+    margin:auto;
+
+}
+
+section{
+
+    padding:90px 0;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+h1,
+h2{
+
+    color:var(--secondary);
+    line-height:1.2;
+
+}
+
+p{
+
+    font-size:16px;
+    line-height:1.9;
+
+}
+
+.section-tag{
+
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:50px;
+    background:#dbeafe;
+    color:var(--primary);
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:18px;
+
+}
+
+
+/*====================================
+BUTTON
+====================================*/
+
+.btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:15px 34px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.35s;
+
+}
+
+.btn.primary{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+.btn.primary:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-4px);
+
+}
+
+.btn.secondary{
+
+    background:#fff;
+    color:var(--primary);
+    border:2px solid var(--primary);
+
+}
+
+.btn.secondary:hover{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+
+/*====================================
+DAYBOOK HERO
+====================================*/
+
+.daybook-banner{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:url("../images/laptop.png") center center/cover no-repeat;
+
+}
+
+/* Dark Overlay */
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,.55) 0%,
+        rgba(0,0,0,.35) 35%,
+        rgba(0,0,0,.10) 70%,
+        rgba(0,0,0,0) 100%
+    );
+
+}
+
+/* Container */
+
+.daybook-banner .container{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:0 60px;
+
+}
+
+/* Content */
+
+.banner-content{
+
+    max-width:600px;
+
+}
+
+.banner-content h1{
+
+    color:#FFC107;
+
+    font-size:58px;
+
+    line-height:1.1;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.banner-content p{
+
+    color:#fff;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+/* Buttons */
+
+.banner-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.banner-buttons .btn{
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.primary{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.secondary{
+
+    background:transparent;
+
+    color:#fff;
+
+    border:2px solid #fff;
+
+}
+
+.primary:hover{
+
+    background:#1d4ed8;
+
+}
+
+.secondary:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.daybook-banner{
+
+    background-position:70% center;
+
+}
+
+.daybook-banner .container{
+
+    padding:0 30px;
+
+}
+
+.banner-content{
+
+    max-width:100%;
+
+}
+
+.banner-content h1{
+
+    font-size:44px;
+
+}
+
+.banner-content p{
+
+    font-size:18px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.daybook-banner{
+
+    min-height:80vh;
+
+    background-position:75% center;
+
+}
+
+.banner-content{
+
+    text-align:center;
+
+}
+
+.banner-content h1{
+
+    font-size:34px;
+
+}
+
+.banner-content p{
+
+    font-size:16px;
+
+}
+
+.banner-buttons{
+
+    flex-direction:column;
+
+}
+
+.banner-buttons .btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+}
+/*====================================
+PRODUCT GRID
+====================================*/
+
+.product-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:70px;
+    align-items:center;
+
+}
+
+.product-grid.reverse{
+
+    direction:rtl;
+
+}
+
+.product-grid.reverse>*{
+
+    direction:ltr;
+
+}
+
+.product-content h2{
+
+    font-size:42px;
+    margin-bottom:25px;
+
+}
+
+.product-content p{
+
+    margin-bottom:18px;
+
+}
+
+.product-image{
+
+    text-align:center;
+
+}
+
+.product-image img{
+
+    border-radius:24px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+.product-image img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+/*====================================
+REPORT IMAGE
+====================================*/
+
+.image-slider{
+
+    display:grid;
+    gap:30px;
+
+}
+
+.image-slider img{
+
+    border-radius:22px;
+    box-shadow:var(--shadow);
+
+}
+
+
+/*====================================
+FEATURES
+====================================*/
+
+.feature-list{
+
+    list-style:none;
+    margin:30px 0;
+
+}
+
+.feature-list li{
+
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    margin-bottom:18px;
+    font-size:17px;
+
+}
+
+.feature-list i{
+
+    color:#16a34a;
+    font-size:22px;
+    margin-top:3px;
+
+}
+
+
+/*====================================
+SECTION DESIGN
+====================================*/
+
+.product-section{
+
+    background:#fff;
+
+}
+
+.reports-section{
+
+    background:#f1f5f9;
+
+}
+
+.features-section{
+
+    background:#fff;
+
+}
+
+
+/*====================================
+ANIMATION
+====================================*/
+
+.daybook-banner,
+.product-section,
+.reports-section,
+.features-section{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*====================================
+RESPONSIVE
+====================================*/
+
+@media(max-width:992px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+gap:50px;
+
+}
+
+.product-grid.reverse{
+
+direction:ltr;
+
+}
+
+.banner-content h1{
+
+font-size:42px;
+
+}
+
+.product-content{
+
+text-align:center;
+
+}
+
+.feature-list li{
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+section{
+
+padding:70px 0;
+
+}
+
+.banner-content h1{
+
+font-size:34px;
+
+}
+
+.product-content h2{
+
+font-size:30px;
+
+}
+
+.banner-buttons{
+
+flex-direction:column;
+
+}
+
+.btn{
+
+width:100%;
+
+}
+
+.daybook-logo{
+
+width:120px;
+
+}
+
+}
+/*====================================
+MODERN CARD DESIGN
+====================================*/
+
+.product-section,
+.reports-section,
+.features-section{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+.product-section::before,
+.reports-section::before,
+.features-section::before{
+
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(37,99,235,.05);
+    top:-120px;
+    right:-120px;
+
+}
+
+.product-section::after,
+.reports-section::after,
+.features-section::after{
+
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:rgba(56,189,248,.06);
+    bottom:-120px;
+    left:-120px;
+
+}
+
+
+/*====================================
+CONTENT CARD
+====================================*/
+
+.product-content{
+
+    background:#fff;
+    padding:50px;
+    border-radius:24px;
+    box-shadow:0 20px 50px rgba(15,23,42,.08);
+    transition:.35s;
+    position:relative;
+    z-index:2;
+
+}
+
+.product-content:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+/*====================================
+IMAGE CARD
+====================================*/
+
+.product-image{
+
+    position:relative;
+
+}
+
+.product-image img{
+
+    width:100%;
+    border-radius:24px;
+    border:8px solid #fff;
+    box-shadow:0 25px 60px rgba(0,0,0,.12);
+
+}
+
+
+/*====================================
+SECTION TITLE
+====================================*/
+
+.product-content h2{
+
+    font-size:44px;
+    font-weight:700;
+    margin-bottom:20px;
+    color:#0f172a;
+
+}
+
+.product-content h2::after{
+
+    content:"";
+    display:block;
+    width:80px;
+    height:4px;
+    background:#2563eb;
+    border-radius:50px;
+    margin-top:18px;
+
+}
+
+
+/*====================================
+PARAGRAPH
+====================================*/
+
+.product-content p{
+
+    color:#64748b;
+    line-height:1.9;
+    margin-bottom:18px;
+
+}
+
+
+/*====================================
+REPORT IMAGES
+====================================*/
+
+.image-slider{
+
+    display:grid;
+    gap:25px;
+
+}
+
+.image-slider img{
+
+    transition:.4s;
+
+}
+
+.image-slider img:hover{
+
+    transform:scale(1.04);
+
+}
+
+
+/*====================================
+FEATURE LIST
+====================================*/
+
+.feature-list{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin:35px 0;
+
+}
+
+.feature-list li{
+
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+    padding:18px 20px;
+    border-radius:16px;
+    transition:.35s;
+
+}
+
+.feature-list li:hover{
+
+    background:#2563eb;
+    color:#fff;
+    transform:translateX(10px);
+
+}
+
+.feature-list li:hover i{
+
+    color:#fff;
+
+}
+
+
+/*====================================
+DOWNLOAD BUTTON
+====================================*/
+
+.btn.primary{
+
+    margin-top:10px;
+
+}
+
+
+/*====================================
+SCROLL ANIMATION
+====================================*/
+
+.product-section,
+.reports-section,
+.features-section{
+
+    animation:fadeSection .9s ease;
+
+}
+
+@keyframes fadeSection{
+
+    from{
+
+        opacity:0;
+        transform:translateY(70px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*====================================
+RESPONSIVE
+====================================*/
+
+@media(max-width:991px){
+
+.product-content{
+
+padding:35px;
+
+}
+
+.feature-list{
+
+grid-template-columns:1fr;
+
+}
+
+.product-content h2{
+
+font-size:34px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.product-content{
+
+padding:25px;
+
+}
+
+.product-image img{
+
+border-width:5px;
+
+}
+
+.product-content h2{
+
+font-size:28px;
+
+}
+
+.section-tag{
+
+font-size:12px;
+padding:7px 15px;
+
+}
+
+}
+/*====================================
+SECTION SPACING
+====================================*/
+
+.product-section,
+.reports-section,
+.features-section{
+
+    padding:120px 0;
+    position:relative;
+
+}
+
+.product-grid{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:80px;
+
+}
+
+.product-grid.reverse{
+
+    direction:rtl;
+
+}
+
+.product-grid.reverse>*{
+
+    direction:ltr;
+
+}
+
+
+/*====================================
+IMAGE EFFECT
+====================================*/
+
+.product-image{
+
+    position:relative;
+
+}
+
+.product-image::before{
+
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#2563eb22,#38bdf822);
+    border-radius:30px;
+    top:18px;
+    left:18px;
+    z-index:-1;
+
+}
+
+.product-image img{
+
+    width:100%;
+    border-radius:24px;
+    transition:.45s ease;
+    box-shadow:0 25px 70px rgba(0,0,0,.12);
+
+}
+
+.product-image:hover img{
+
+    transform:translateY(-10px) scale(1.03);
+
+}
+
+
+/*====================================
+TEXT DESIGN
+====================================*/
+
+.product-content{
+
+    position:relative;
+
+}
+
+.product-content h2{
+
+    font-size:48px;
+    line-height:1.2;
+    margin-bottom:25px;
+    font-weight:700;
+    color:#0f172a;
+
+}
+
+.product-content p{
+
+    font-size:17px;
+    line-height:1.9;
+    color:#64748b;
+    margin-bottom:18px;
+
+}
+
+
+/*====================================
+SECTION TAG
+====================================*/
+
+.section-tag{
+
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:40px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:1px;
+    margin-bottom:20px;
+
+}
+
+
+/*====================================
+FEATURE BOXES
+====================================*/
+
+.feature-list{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin:35px 0;
+
+}
+
+.feature-list li{
+
+    list-style:none;
+    background:#fff;
+    border-radius:18px;
+    padding:18px 20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+    transition:.35s;
+
+}
+
+.feature-list li i{
+
+    color:#2563eb;
+    font-size:20px;
+
+}
+
+.feature-list li:hover{
+
+    background:#2563eb;
+    color:#fff;
+    transform:translateY(-8px);
+
+}
+
+.feature-list li:hover i{
+
+    color:#fff;
+
+}
+
+
+/*====================================
+BUTTON STYLE
+====================================*/
+
+.btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:16px 38px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.35s;
+
+}
+
+.btn.primary{
+
+    background:#2563eb;
+    color:#fff;
+    box-shadow:0 15px 35px rgba(37,99,235,.30);
+
+}
+
+.btn.primary:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-4px);
+
+}
+
+.btn.secondary{
+
+    background:#fff;
+    color:#2563eb;
+    border:2px solid #2563eb;
+
+}
+
+.btn.secondary:hover{
+
+    background:#2563eb;
+    color:#fff;
+
+}
+
+
+/*====================================
+IMAGE SLIDER DESIGN
+====================================*/
+
+.image-slider{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+.image-slider img{
+
+    border-radius:22px;
+    transition:.35s;
+
+}
+
+.image-slider img:hover{
+
+    transform:scale(1.04);
+
+}
+
+
+/*====================================
+BACKGROUND SHAPES
+====================================*/
+
+.product-section::before,
+.reports-section::before,
+.features-section::before{
+
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    background:rgba(37,99,235,.04);
+    top:-180px;
+    right:-180px;
+
+}
+
+.product-section::after,
+.reports-section::after,
+.features-section::after{
+
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(56,189,248,.05);
+    bottom:-150px;
+    left:-150px;
+
+}
+
+
+/*====================================
+RESPONSIVE
+====================================*/
+
+@media(max-width:992px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+gap:60px;
+
+}
+
+.product-grid.reverse{
+
+direction:ltr;
+
+}
+
+.product-content{
+
+text-align:center;
+
+}
+
+.product-content h2{
+
+font-size:36px;
+
+}
+
+.feature-list{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.product-section,
+.reports-section,
+.features-section{
+
+padding:70px 0;
+
+}
+
+.product-content h2{
+
+font-size:30px;
+
+}
+
+.product-content p{
+
+font-size:15px;
+
+}
+
+.btn{
+
+width:100%;
+
+}
+
+}
+/*=========================================
+PREMIUM ANIMATIONS
+=========================================*/
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(70px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(.85);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.daybook-banner{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.product-image img{
+
+    animation:float 5s ease-in-out infinite;
+
+}
+
+.product-content{
+
+    animation:zoomIn .8s ease;
+
+}
+
+
+/*=========================================
+SECTION DIVIDER
+=========================================*/
+
+.product-section,
+.reports-section,
+.features-section{
+
+    border-top:1px solid #edf2f7;
+
+}
+
+.reports-section{
+
+    background:linear-gradient(to bottom,#f8fbff,#eef6ff);
+
+}
+
+.features-section{
+
+    background:#ffffff;
+
+}
+
+
+/*=========================================
+TEXT EFFECT
+=========================================*/
+
+.product-content h2{
+
+    position:relative;
+
+}
+
+.product-content h2 span{
+
+    color:#2563eb;
+
+}
+
+.product-content h2::before{
+
+    content:"";
+    position:absolute;
+    width:90px;
+    height:5px;
+    background:#2563eb;
+    left:0;
+    bottom:-18px;
+    border-radius:20px;
+
+}
+
+
+/*=========================================
+PARAGRAPH
+=========================================*/
+
+.product-content p{
+
+    transition:.3s;
+
+}
+
+.product-content:hover p{
+
+    color:#475569;
+
+}
+
+
+/*=========================================
+IMAGE SHADOW
+=========================================*/
+
+.product-image img{
+
+    filter:drop-shadow(0 20px 40px rgba(0,0,0,.12));
+
+}
+
+.product-image:hover img{
+
+    filter:drop-shadow(0 30px 60px rgba(37,99,235,.25));
+
+}
+
+
+/*=========================================
+FEATURE ICON
+=========================================*/
+
+.feature-list li{
+
+    overflow:hidden;
+    position:relative;
+
+}
+
+.feature-list li::before{
+
+    content:"";
+    position:absolute;
+    width:0;
+    height:100%;
+    background:#2563eb;
+    left:0;
+    top:0;
+    transition:.4s;
+    z-index:-1;
+
+}
+
+.feature-list li:hover::before{
+
+    width:100%;
+
+}
+
+
+/*=========================================
+BUTTON EFFECT
+=========================================*/
+
+.btn{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+.btn::before{
+
+    content:"";
+    position:absolute;
+    width:0;
+    height:100%;
+    background:rgba(255,255,255,.18);
+    left:-30px;
+    top:0;
+    transform:skewX(-25deg);
+    transition:.5s;
+
+}
+
+.btn:hover::before{
+
+    width:180%;
+
+}
+
+
+/*=========================================
+GLASS CARD
+=========================================*/
+
+.product-content{
+
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.92);
+
+}
+
+
+/*=========================================
+SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+.product-content h2::before{
+
+left:50%;
+transform:translateX(-50%);
+
+}
+
+.feature-list li{
+
+justify-content:flex-start;
+
+}
+
+}
+
+.reports-section .product-grid{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.reports-section .product-content{
+    flex:1;
+}
+
+.reports-section .product-image{
+    flex:1;
+    position:relative;
+    height:500px;
+    overflow:hidden;
+}
+
+.reports-section .image-slider{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+
+.reports-section .image-slider img{
+    position:absolute;
+    top:50%;
+    left:0;
+    width:100%;
+    max-width:600px;
+    transform:translateY(-50%);
+    object-fit:contain;
+
+    opacity:0;
+    animation:reportSlider 8s infinite;
+}
+
+.reports-section .image-slider img:nth-child(1){
+    animation-delay:0s;
+}
+
+.reports-section .image-slider img:nth-child(2){
+    animation-delay:4s;
+}
+
+@keyframes reportSlider{
+
+    0%{
+        opacity:0;
+        transform:translate(120px,-50%);
+    }
+
+    10%{
+        opacity:1;
+        transform:translate(0,-50%);
+    }
+
+    45%{
+        opacity:1;
+        transform:translate(0,-50%);
+    }
+
+    55%{
+        opacity:0;
+        transform:translate(-120px,-50%);
+    }
+
+    100%{
+        opacity:0;
+        transform:translate(-120px,-50%);
+    }
+}
